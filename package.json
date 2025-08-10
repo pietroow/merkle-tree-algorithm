@@ -1,0 +1,27 @@
+{
+  "name": "merkle-tree-algorithm",
+  "version": "1.0.0",
+  "description": "A step-by-step implementation of a Merkle Tree with tests and documentation",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha \"test/**/*.spec.js\"",
+    "test:step1": "mocha \"test/step-01*.spec.js\"",
+    "test:step2": "mocha \"test/step-02*.spec.js\"",
+    "test:step3": "mocha \"test/step-03*.spec.js\"",
+    "test:step4": "mocha \"test/step-04*.spec.js\"",
+    "test:step5": "mocha \"test/step-05*.spec.js\""
+  },
+  "keywords": [
+    "merkle",
+    "merkle-tree",
+    "blockchain",
+    "cryptography",
+    "data-structures"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0"
+  }
+}
