@@ -29,9 +29,9 @@ For leaves `['A', 'B']` with concat function `(a, b) => Hash(${a} + ${b})`:
 
 ## Test File
 
-`test/step-01.combine-two-leaves.spec.js`
+`packages/merkle-tree/test/step-01.combine-two-leaves.spec.js`
 
-Run with: `npm run test:step1`
+Run with: `npm run test:merkle:step1`
 
 ## Notes
 

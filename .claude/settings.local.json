@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run test:trie:*)",
+      "Bash(npm install)",
+      "Bash(npx mocha \"patricia/test/**/*.spec.js\")",
+      "Bash(npx mocha \"test/**/*.spec.js\")",
+      "Bash(npm run test:merkle:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run use-case:example:*)",
+      "Bash(npm test)",
+      "Bash(git add:*)"
+    ]
+  }
+}

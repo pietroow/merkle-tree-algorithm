@@ -60,9 +60,9 @@ The verification catches:
 
 ## Test File
 
-`test/step-05.verify-proof.spec.js`
+`packages/merkle-tree/test/step-05.verify-proof.spec.js`
 
-Run with: `npm run test:step5`
+Run with: `npm run test:merkle:step5`
 
 ## Notes
 

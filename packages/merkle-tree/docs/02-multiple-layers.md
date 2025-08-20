@@ -44,9 +44,9 @@ For 8 leaves `['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']`:
 
 ## Test File
 
-`test/step-02.multiple-layers.spec.js`
+`packages/merkle-tree/test/step-02.multiple-layers.spec.js`
 
-Run with: `npm run test:step2`
+Run with: `npm run test:merkle:step2`
 
 ## Notes
 

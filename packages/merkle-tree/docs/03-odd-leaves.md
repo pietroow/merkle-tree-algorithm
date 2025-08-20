@@ -52,9 +52,9 @@ For 7 leaves `['A', 'B', 'C', 'D', 'E', 'F', 'G']`:
 
 ## Test File
 
-`test/step-03.odd-leaves.spec.js`
+`packages/merkle-tree/test/step-03.odd-leaves.spec.js`
 
-Run with: `npm run test:step3`
+Run with: `npm run test:merkle:step3`
 
 ## Notes
 

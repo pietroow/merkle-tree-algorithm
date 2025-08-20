@@ -1,22 +1,32 @@
 {
-  "name": "merkle-tree-algorithm",
+  "name": "data-structures-algorithms",
   "version": "1.0.0",
-  "description": "A step-by-step implementation of a Merkle Tree with tests and documentation",
+  "description": "A collection of data structure implementations: Merkle Tree, Patricia Trie, and real-world use cases",
   "main": "index.js",
   "scripts": {
-    "test": "mocha \"test/**/*.spec.js\"",
-    "test:step1": "mocha \"test/step-01*.spec.js\"",
-    "test:step2": "mocha \"test/step-02*.spec.js\"",
-    "test:step3": "mocha \"test/step-03*.spec.js\"",
-    "test:step4": "mocha \"test/step-04*.spec.js\"",
-    "test:step5": "mocha \"test/step-05*.spec.js\""
+    "test": "mocha \"packages/**/test/**/*.spec.js\"",
+    "test:merkle": "mocha \"packages/merkle-tree/test/**/*.spec.js\"",
+    "test:merkle:step1": "mocha \"packages/merkle-tree/test/step-01*.spec.js\"",
+    "test:merkle:step2": "mocha \"packages/merkle-tree/test/step-02*.spec.js\"",
+    "test:merkle:step3": "mocha \"packages/merkle-tree/test/step-03*.spec.js\"",
+    "test:merkle:step4": "mocha \"packages/merkle-tree/test/step-04*.spec.js\"",
+    "test:merkle:step5": "mocha \"packages/merkle-tree/test/step-05*.spec.js\"",
+    "test:trie": "mocha \"packages/patricia-trie/test/**/*.spec.js\"",
+    "test:trie:step1": "mocha \"packages/patricia-trie/test/step-01*.spec.js\"",
+    "test:trie:step2": "mocha \"packages/patricia-trie/test/step-02*.spec.js\"",
+    "test:trie:step3": "mocha \"packages/patricia-trie/test/step-03*.spec.js\"",
+    "test:trie:step4": "mocha \"packages/patricia-trie/test/step-04*.spec.js\""
   },
   "keywords": [
     "merkle",
     "merkle-tree",
     "blockchain",
     "cryptography",
-    "data-structures"
+    "data-structures",
+    "trie",
+    "patricia-trie",
+    "prefix-tree",
+    "algorithms"
   ],
   "author": "",
   "license": "MIT",

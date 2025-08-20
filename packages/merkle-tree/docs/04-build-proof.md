@@ -59,9 +59,9 @@ When a node has no sibling (carried up from odd layer), no proof entry is added 
 
 ## Test File
 
-`test/step-04.build-proof.spec.js`
+`packages/merkle-tree/test/step-04.build-proof.spec.js`
 
-Run with: `npm run test:step4`
+Run with: `npm run test:merkle:step4`
 
 ## Notes
 
