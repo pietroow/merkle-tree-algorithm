@@ -4,7 +4,7 @@ A collection of data structure implementations in Node.js with comprehensive tes
 
 - **Merkle Tree** - Cryptographic data structure for efficient verification
 - **Patricia Trie** - Prefix tree for efficient string storage and retrieval
-- **(Coming Soon) Real-World Use Cases** - Practical applications combining these data structures
+- **Gift List Use Case** - Real-world Merkle proof demonstration (client/server)
 
 ---
 
@@ -185,6 +185,41 @@ For words HELLO and HELP:
 
 ---
 
+## Gift List Use Case
+
+A real-world demonstration of Merkle proofs using a client/server architecture.
+
+### Scenario
+
+- **Server** (Verifier): Holds only the Merkle root of a "Nice List" (1000 names)
+- **Client** (Prover): Proves they're on the list using a Merkle proof
+- The server can verify membership without storing the entire list
+
+### Running the Use Case
+
+```bash
+# Terminal 1: Start the server (port 1225)
+npm run use-case:server
+
+# Terminal 2: Run the client
+npm run use-case:client
+
+# Or run the standalone example
+npm run use-case:example
+```
+
+### Key Concepts Demonstrated
+
+- **Efficient Verification**: Server stores only a 32-byte root, not 1000 names
+- **Privacy Preserving**: Server never needs to see the full list
+- **Logarithmic Proof Size**: Only ~10 hashes needed for 1000 names
+
+### Documentation
+
+- [Gift List README](packages/use-case/README.md)
+
+---
+
 ## Project Structure
 
 ```
@@ -224,6 +259,17 @@ data-structures-algorithms/
         03-insert-branching.md
         04-contains.md
       index.js              # Exports Trie and TrieNode
+    use-case/
+      client/
+        index.js            # Prover - generates and sends Merkle proof
+      server/
+        index.js            # Verifier - validates proofs against root
+      utils/
+        MerkleTree.js       # Keccak256-based Merkle Tree
+        verifyProof.js      # Proof verification
+        niceList.json       # 1000 names for testing
+        example.js          # Standalone demo
+      README.md
   index.js                  # Root entry point - exports all data structures
   package.json
   README.md

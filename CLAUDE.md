@@ -40,6 +40,14 @@ To run a specific Patricia Trie test file directly:
 npx mocha "packages/patricia-trie/test/step-01*.spec.js"
 ```
 
+### Gift List Use Case
+
+```bash
+npm run use-case:server   # Start the verifier server (port 1225)
+npm run use-case:client   # Run the prover client
+npm run use-case:example  # Run standalone example
+```
+
 ## Architecture
 
 This is a monorepo containing multiple data structure implementations in Node.js using CommonJS modules. The test framework is Mocha with Chai assertions.
@@ -50,7 +58,7 @@ This is a monorepo containing multiple data structure implementations in Node.js
 packages/
   merkle-tree/       # Merkle Tree implementation
   patricia-trie/     # Patricia Trie implementation
-  (future packages)  # Real-world use cases combining these structures
+  use-case/          # Gift List - real-world Merkle proof demo
 ```
 
 Each package follows a consistent structure:
@@ -102,6 +110,27 @@ When a layer has an odd number of nodes, the last unpaired node is **carried up 
 #### Entry Point
 
 - `index.js` exports `{ Trie, TrieNode }`
+
+### Gift List Use Case (`packages/use-case/`)
+
+A real-world demonstration of Merkle proofs for membership verification.
+
+#### Architecture
+
+- **Server** (`server/index.js`): Express server on port 1225. Holds only the Merkle root, verifies proofs via POST `/gift`
+- **Client** (`client/index.js`): Generates Merkle proof for a name and sends to server
+- **Utils**:
+  - `MerkleTree.js`: Keccak256-based implementation (Ethereum-style)
+  - `verifyProof.js`: Proof verification function
+  - `niceList.json`: 1000 test names
+  - `example.js`: Standalone demo script
+
+#### Flow
+
+1. Server builds Merkle Tree from `niceList.json`, stores only root
+2. Client finds their name's index, generates proof
+3. Client sends `{ name, proof }` to server
+4. Server verifies proof against root, responds with result
 
 ### Root Entry Point
 

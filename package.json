@@ -15,7 +15,10 @@
     "test:trie:step1": "mocha \"packages/patricia-trie/test/step-01*.spec.js\"",
     "test:trie:step2": "mocha \"packages/patricia-trie/test/step-02*.spec.js\"",
     "test:trie:step3": "mocha \"packages/patricia-trie/test/step-03*.spec.js\"",
-    "test:trie:step4": "mocha \"packages/patricia-trie/test/step-04*.spec.js\""
+    "test:trie:step4": "mocha \"packages/patricia-trie/test/step-04*.spec.js\"",
+    "use-case:server": "node packages/use-case/server/index.js",
+    "use-case:client": "node packages/use-case/client/index.js",
+    "use-case:example": "node packages/use-case/utils/example.js"
   },
   "keywords": [
     "merkle",
@@ -33,5 +36,10 @@
   "devDependencies": {
     "chai": "^4.3.7",
     "mocha": "^10.2.0"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "ethereum-cryptography": "^3.2.0",
+    "express": "^5.2.1"
   }
 }
