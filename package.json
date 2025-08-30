@@ -1,5 +1,5 @@
 {
-  "name": "data-structures-algorithms",
+  "name": "blockchain-data-structures",
   "version": "1.0.0",
   "description": "A collection of data structure implementations: Merkle Tree, Patricia Trie, and real-world use cases",
   "main": "index.js",
